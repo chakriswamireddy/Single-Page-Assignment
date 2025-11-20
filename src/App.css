@@ -1,1 +1,16 @@
 @import "tailwindcss";
+ 
+ 
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+ 
+
+
+body {
+    background-color: #F2F6F8;
+    font-family: "Jost", sans-serif;
+}
+
+.font-comorat {
+    font-family: "Cormorant", serif;
+}
+
